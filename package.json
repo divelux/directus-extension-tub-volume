@@ -1,0 +1,54 @@
+{
+	"name": "directus-extension-tub-volume",
+	"description": "Work out the water volume of a round, rectangular or oval tub (cold plunge, hot tub, stock tank) from its inside size and save it in gallons or liters.",
+	"icon": "water_full",
+	"version": "1.0.0",
+	"license": "MIT",
+	"author": "DIVELUX",
+	"homepage": "https://diveluxwellness.com/tools/cold-plunge-volume-calculator/",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/divelux/directus-extension-tub-volume.git"
+	},
+	"bugs": {
+		"url": "https://github.com/divelux/directus-extension-tub-volume/issues"
+	},
+	"keywords": [
+		"directus",
+		"directus-extension",
+		"directus-extension-interface",
+		"directus-custom-interface",
+		"volume",
+		"gallons",
+		"liters",
+		"cold-plunge",
+		"hot-tub"
+	],
+	"type": "module",
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"directus:extension": {
+		"type": "interface",
+		"path": "dist/index.js",
+		"source": "src/index.ts",
+		"host": "^11.0.0 || ^12.0.0"
+	},
+	"scripts": {
+		"build": "directus-extension build",
+		"dev": "directus-extension build -w --no-minify",
+		"link": "directus-extension link",
+		"validate": "directus-extension validate",
+		"test": "node --test test/"
+	},
+	"devDependencies": {
+		"@directus/extensions-sdk": "18.1.2",
+		"typescript": "^5.9.3",
+		"vue": "^3.5.46",
+		"@happy-dom/global-registrator": "^20.14.6",
+		"@vue/test-utils": "^2.4.6",
+		"happy-dom": "^20.0.0"
+	}
+}
