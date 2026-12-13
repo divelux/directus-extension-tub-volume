@@ -1,5 +1,7 @@
 # Tub Volume — Directus interface
 
+> Made by **DIVELUX Wellness** ([diveluxwellness.com](https://diveluxwellness.com/)) — a US store for portable cold plunge tubs, water chillers, portable saunas and red light therapy. Free tools: [diveluxwellness.com/tools](https://diveluxwellness.com/tools/).
+
 A Directus interface for number fields that works out how much water a tub holds. Editors pick the shape (round/barrel, rectangular or oval), type the **inside** length, width (or diameter) and water depth, and save the result in US gallons or liters. Useful for product catalogs of cold plunge tubs, hot tubs, stock tanks or planters, and for spa or gym equipment records.
 
 Below the inputs it also shows:
